@@ -1,10 +1,12 @@
-from distutils.core import setup
+from setuptools import setup
+
 setup(
     name='IlluminaBeadArrayFiles',
     description='Library to read data format related to Illumina genotyping bead arrays',
     author='Illumina',
     author_email='ryankelley@illumina.com',
     packages=['IlluminaBeadArrayFiles'],
-    package_dir={'IlluminaBeadArrayFiles' : 'module'},
-    version='1.3.4'
+    package_dir={'IlluminaBeadArrayFiles': 'module'},
+    version='1.3.4',
+    install_requires=['numpy'],
 )

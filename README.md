@@ -1,21 +1,14 @@
-# IlluminaBeadArrayFiles
-Library to parse binary file formats related to Illumina bead arrays. The IlluminaBeadArrayFiles library provides a parser to extract information from these binary files.
+# IlluminaBeadArrayFiles / Custom modification
+Library to parse binary file formats related to Illumina bead arrays. The IlluminaBeadArrayFiles library provides a parser to extract information from these binary files. Modified to support installation in python versions > 3.8.
 
-## Generating GTC files
-If you have intensity data files (IDATs) for which GTC files are not currently available, it is possible to generate these files using Illumina software. We recommend using [DRAGEN Array](https://support.illumina.com/array/array_software/dragen-array-secondary-analysis.html).
-
-## Build instructions
-The IlluminaBeadArrayFiles repository supports building a package with the python distutils module (https://docs.python.org/2/distutils/setupscript.html). To build a source distribution, run the included setup.py script supplying the "sdist" command
-
->python setup.py sdist
 
 ## Installation instructions
-After unpacking the installation package, run the setup.py script supplying the "install" command
+To install the package, run the following command:
 
->python setup.py install
+>pip install .
 
 ## Dependencies
-The library depends on the availability of the numpy package in the python installation (http://www.numpy.org/)
+Prior to installing this library, ensure the `arraygeno-pipeline` is available. Activate it, the install this library. The library depends on the availability of both the `numpy` as well as the `scipy` packages in the python installation.
 
 ## Example usage
 

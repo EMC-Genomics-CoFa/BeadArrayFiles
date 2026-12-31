@@ -183,6 +183,7 @@ class SourceStrand(object):
                 "Unexpected value for source strand " + source_strand)
 
 class RefStrand(object):
+    Unknown_custom = "?"
     Unknown = 0
     Plus = 1
     Minus = 2
@@ -201,7 +202,7 @@ class RefStrand(object):
         Raises:
             ValueError: Unexpected value for reference strand
         """
-        if ref_strand == RefStrand.Unknown:
+        if (ref_strand == RefStrand.Unknown) or (ref_strand == RefStrand.Unknown_custom):
             return "U"
         elif ref_strand == RefStrand.Plus:
             return "+"
@@ -224,7 +225,7 @@ class RefStrand(object):
         Raises:
             ValueError: Unexpected value for reference strand
         """
-        if ref_strand == "U" or ref_strand == "":
+        if ref_strand == "U" or ref_strand == "" or ref_strand == "?":
             return RefStrand.Unknown
         if ref_strand == "+":
             return RefStrand.Plus
